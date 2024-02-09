@@ -16,8 +16,18 @@ This is an Incomplete list of what schould be documented where
       - What are the components
       - How do they interact with each other
       - Code Diagrams
+      - Remarks
+        - should be placed in each submodule (i.e. [JLib.Data.Authorization](../blob/main/JLib/Data/Authorization/JLib.Data.Authorization%20Documentation.md))
+        - must be included in every project, enforced by the [Directory Build Props](../blob/main/Directory.Build.props)
+          - should at least describe what this module/project entails
+        - named $(MSBuildProjectName).Documentation.md
+          - Reason: one markdown is disassociates it from the code it describes
   - Example (Unit-)Test Projects
-    - Examples of how to use the code
+    - Examples of how to use the module
+    - The Project Should have the [ModuleName].Examples suffix, not [ModuleName].Tests Suffix
+      - Examples are not to be considered tests as they try to communicate code to a developer and do not try to test it
+      - Example tests should not be expected to fail (for example making a snapshot test of Guid.NewGuid)
+        - If you expect code to fail, either wrap it in a try catch block or preferably the ShouldThrow validation of FluentValidation
 - Wiki
   - Usage Documentation
   - Examples of how to use the code, referencing an example project
