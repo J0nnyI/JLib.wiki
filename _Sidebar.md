@@ -1,6 +1,6 @@
 - [[Home]]
   - [[JLib]]
-    - [[JLib.Reflection.md]]
+    - [[JLib.Reflection]]
     - [[JLib.Data]]
       - Authentication
     - [Readme](../blob/main/JLib/JLib.Documentation.md)
