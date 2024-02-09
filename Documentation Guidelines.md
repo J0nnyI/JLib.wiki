@@ -1,36 +1,39 @@
-This is an Incomplete list of what schould be documented where
+This is an incomplete list of what schould be documented where
 
 - Code
   - Comments
-    - a description of how this function works
-    - a description of how why this has been done this way
-    - remarks for the next developer
+    - A description of how this function works
+    - A description of how why this has been done this way
+    - Remarks for the next developer
     - Reasoning: summaries are the wrong location and a developer won't look anywhere else for things like this
   - Summaries
     - A description of what the thing does
     - A description of the behavior
     - Examples if they improve the behavior description
     - Reasuning: 
-  - README Files
-    - Technical Documentation
+  - Readme files
+    - Links to submodule readme files
+    - Technical documentation
       - What are the components
       - How do they interact with each other
-      - Code Diagrams
+      - Code diagrams
       - Remarks
-        - should be placed in each submodule (i.e. [JLib.Data.Authorization](../blob/main/JLib/Data/Authorization/JLib.Data.Authorization%20Documentation.md))
-        - must be included in every project, enforced by the [Directory Build Props](../blob/main/Directory.Build.props)
-          - should at least describe what this module/project entails
-        - named $(MSBuildProjectName).Documentation.md
+        - Should be placed in each submodule (i.e. [JLib.Data.Authorization](../blob/main/JLib/Data/Authorization/JLib.Data.Authorization%20Documentation.md))
+        - Must be included in every project, enforced by the [Directory Build Props](../blob/main/Directory.Build.props)
+          - Should at least describe what this module/project entails
+        - Named $(MSBuildProjectName).Documentation.md
           - Reason: one markdown is disassociates it from the code it describes
-  - Example (Unit-)Test Projects
+  - Example projects
     - Examples of how to use the module
-    - The Project Should have the [ModuleName].Examples suffix, not [ModuleName].Tests Suffix
+    - The project should have the [ModuleName].Examples suffix, not [ModuleName].Tests suffix and be contained in the [Examples sub directory](../tree/DpExamples/Examples)
       - Examples are not to be considered tests as they try to communicate code to a developer and do not try to test it
       - Example tests should not be expected to fail (for example making a snapshot test of Guid.NewGuid)
         - If you expect code to fail, either wrap it in a try catch block or preferably the ShouldThrow validation of FluentValidation
 - Wiki
+  - Project description
   - Usage Documentation
   - Examples of how to use the code, referencing an example project
-  - might be included as submodule of the code solution to link a wiki and code versions
-    - disadvantage: the users have to update the wiki submodule when it changes
-      - might be automated via pipelines
+  - Best practices, do's and dont's
+  - Might be included as git submodule of the code solution to link a wiki and code versions
+    - Disadvantage: the users have to update the wiki submodule when it changes
+      - Might be automated via pipelines
