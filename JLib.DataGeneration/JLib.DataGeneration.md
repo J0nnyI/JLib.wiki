@@ -5,6 +5,8 @@ This library simplifies the generation of relational data using packages and sim
 - [JLib](JLib)
   - [[JLib.Reflection]]
     - [[JLib.Reflection#TypeCache|TypeCache]]
+    - [[JLib.Reflection|TypeCache]]
+    - [[JLib.Reflection#TypeCache]]
   - [[JLib.Automapper]]
     - [[ValueTypeProfile]]
   - [[JLib.ValueTypes]]
