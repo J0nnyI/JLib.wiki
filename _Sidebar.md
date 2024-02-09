@@ -7,7 +7,7 @@
     - [[JLib.Exceptions]]
     - [[JLib.Helper]]
     - [[JLib.ValueTypes]]
-  - [[JLib.DataGeneration]]
+  - [JLib.DataGeneration](JLib.DataGeneration)
     - DataPackages
     - IdRegistry
     - DataPackages
