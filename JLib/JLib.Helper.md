@@ -1,0 +1,1 @@
+helper classes to reduce boilerplate and improve readabillity
