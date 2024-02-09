@@ -1,5 +1,5 @@
 - [[Home]]
-  - [JLib](docs/README.md)
+  - [JLib](docs/Home.md)
     - Documentation
     - JLib.Data
       - Authentication
