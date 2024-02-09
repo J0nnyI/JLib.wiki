@@ -1,2 +1,11 @@
-- Test
-  - other link
+- [[Home]]
+  - [JLib](docs/README.md)
+    - Documentation
+    - JLib.Data
+      - Authentication
+  - JLib.DataGeneration
+    - Readme
+    - DataPackages
+    - IdRegistry
+  - JLib.EfCore
+  - JLib.HotChocolate
