@@ -1,5 +1,5 @@
 - [[Home]]
-  - [[JLib]]
+  - [JLib](JLib)
     - [[JLib.Reflection]]
     - [[JLib.Data]]
       - Authentication
