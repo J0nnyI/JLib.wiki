@@ -1,3 +1,1 @@
-Components
-    test
-Others
+Main
