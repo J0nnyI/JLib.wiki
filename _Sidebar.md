@@ -1,5 +1,5 @@
 - [[Home]]
-  - [JLib](https://github.com/JonnyIV/JLib/blob/main/JLib/JLib.Documentation.md)
+  - [JLib](../blob/main/JLib/JLib.Documentation.md)
     - Documentation
     - JLib.Data
       - Authentication
