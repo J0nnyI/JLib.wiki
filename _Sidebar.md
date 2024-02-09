@@ -1,17 +1,16 @@
-- [[Home]]
-  - [JLib](JLib)
-    - [[JLib.Reflection]]
-    - [[JLib.Data]]
-      - Authentication
-    - [[JLib.Automapper]]
-    - [[JLib.Exceptions]]
-    - [[JLib.Helper]]
-    - [[JLib.ValueTypes]]
-  - [JLib.DataGeneration](JLib.DataGeneration)
-    - DataPackages
-    - IdRegistry
-    - DataPackages
-  - JLib.EfCore
-  - JLib.HotChocolate
-  - JLib.Testing
-  - [[Documentation Guidelines]]
+- [JLib](JLib)
+  - [[JLib.Reflection]]
+  - [[JLib.Data]]
+    - Authentication
+  - [[JLib.Automapper]]
+  - [[JLib.Exceptions]]
+  - [[JLib.Helper]]
+  - [[JLib.ValueTypes]]
+- [JLib.DataGeneration](JLib.DataGeneration)
+  - DataPackages
+  - IdRegistry
+  - DataPackages
+- JLib.EfCore
+- JLib.HotChocolate
+- JLib.Testing
+- [[Documentation Guidelines]]
