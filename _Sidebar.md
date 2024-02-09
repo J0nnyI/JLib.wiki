@@ -3,12 +3,14 @@
     - [[JLib.Reflection]]
     - [[JLib.Data]]
       - Authentication
-    - [Readme](../blob/main/JLib/JLib.Documentation.md)
-  - JLib.DataGeneration
+    - [[JLib.Automapper]]
+    - [[JLib.Exceptions]]
+    - [[JLib.Helper]]
+    - [[JLib.ValueTypes]]
+  - [[JLib.DataGeneration]]
     - DataPackages
     - IdRegistry
-    - [DataPackages]()
-    - [Readme](../blob/main/JLib.DataGeneration/JLib.DataGeneration.Documentation.md)
+    - DataPackages
   - JLib.EfCore
   - JLib.HotChocolate
   - JLib.Testing
