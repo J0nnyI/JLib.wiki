@@ -1,11 +1,15 @@
 - [[Home]]
-  - [JLib](../blob/main/JLib/JLib.Documentation.md)
+  - JLib
     - Documentation
     - JLib.Data
       - Authentication
+    - [Readme](../blob/main/JLib/JLib.Documentation.md)
   - JLib.DataGeneration
-    - Readme
     - DataPackages
     - IdRegistry
+    - [DataPackages]()
+    - [Readme](../blob/main/JLib.DataGeneration/JLib.DataGeneration.Documentation.md)
   - JLib.EfCore
   - JLib.HotChocolate
+  - JLib.Testing
+  - [[Documentation Guidelines]]

@@ -1,0 +1,26 @@
+This is an Incomplete list of what schould be documented where
+
+- Code
+  - Comments
+    - a description of how this function works
+    - a description of how why this has been done this way
+    - remarks for the next developer
+    - Reasoning: summaries are the wrong location and a developer won't look anywhere else for things like this
+  - Summaries
+    - A description of what the thing does
+    - A description of the behavior
+    - Examples if they improve the behavior description
+    - Reasuning: 
+  - README Files
+    - Technical Documentation
+      - What are the components
+      - How do they interact with each other
+      - Code Diagrams
+  - Example (Unit-)Test Projects
+    - Examples of how to use the code
+- Wiki
+  - Usage Documentation
+  - Examples of how to use the code, referencing an example project
+  - might be included as submodule of the code solution to link a wiki and code versions
+    - disadvantage: the users have to update the wiki submodule when it changes
+      - might be automated via pipelines
