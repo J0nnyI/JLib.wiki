@@ -4,15 +4,11 @@ This library simplifies the generation of relational data using packages and sim
 # Required Submodules
 - [JLib](JLib)
   - [[JLib.Reflection]]
-    - [[JLib.Reflection#TypeCache|TypeCache]]
-    - [[JLib.Reflection|TypeCache]]
-    - [[JLib.Reflection | TypeCache]]
-    - [[JLib.Reflection#TypeCache]]
     - [TypeCache](JLib.Reflection#TypeCache)
   - [[JLib.Automapper]]
     - [[ValueTypeProfile]]
   - [[JLib.ValueTypes]]
-    - [[JLib.ValueTypes#ValueTypes|ValueTypes]]
+    - [ValueTypes](JLib.ValueTypes#ValueTypes)
   - [[JLib.Exceptions]]
-    - [[JLib.Exceptions#ExceptionManager|ExceptionManager]]
+    - [ExceptionManager](JLib.Exceptions#ExceptionManager)
 - DependencyInjection
