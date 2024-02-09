@@ -10,7 +10,7 @@ This is an incomplete list of what schould be documented where
     - A description of what the thing does
     - A description of the behavior
     - Examples if they improve the behavior description
-    - Reasuning: 
+    - Reasoning: this the industry standard way to do it
   - Readme files
     - Links to submodule readme files
     - Technical documentation
@@ -23,12 +23,17 @@ This is an incomplete list of what schould be documented where
           - Should at least describe what this module/project entails
         - Named $(MSBuildProjectName).Documentation.md
           - Reason: one markdown is disassociates it from the code it describes
+    - Reasoning: 
+      - Users should not have to navigate the repository in order to get to the documentation
+      - Documentation about the interaction of classes can not be added to a single class, since multiple classes are involved
+      - The technical documentation should always match the current version, which would not be the case if it was added to the wiki
   - Example projects
     - Examples of how to use the module
     - The project should have the [ModuleName].Examples suffix, not [ModuleName].Tests suffix and be contained in the [Examples sub directory](../tree/DpExamples/Examples)
       - Examples are not to be considered tests as they try to communicate code to a developer and do not try to test it
       - Example tests should not be expected to fail (for example making a snapshot test of Guid.NewGuid)
         - If you expect code to fail, either wrap it in a try catch block or preferably the ShouldThrow validation of FluentValidation
+    - It 
 - Wiki
   - Project description
   - Usage Documentation

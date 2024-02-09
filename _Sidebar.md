@@ -1,7 +1,7 @@
 - [[Home]]
-  - JLib
-    - Documentation
-    - JLib.Data
+  - [[JLib]]
+    - [[JLib.Reflection.md]]
+    - [[JLib.Data]]
       - Authentication
     - [Readme](../blob/main/JLib/JLib.Documentation.md)
   - JLib.DataGeneration
