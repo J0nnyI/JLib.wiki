@@ -5,4 +5,8 @@ This library simplifies the generation of relational data using packages and sim
 - [TypeCache](JLib.Reflection#TypeCache)
 - [ValueTypes](JLib.ValueTypes#ValueTypes)
 - [ExceptionManager](JLib.Exceptions#ExceptionManager)
-- Automapper Helper
+- [Automapper Helper](JLib.Automapper)
+
+# DataPackages
+
+# IdRegistry

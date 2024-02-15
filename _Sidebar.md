@@ -1,16 +1,23 @@
-- [JLib](JLib)
-  - [[JLib.Reflection]]
-  - [[JLib.Data]]
-    - Authentication
-  - [[JLib.Automapper]]
-  - [[JLib.Exceptions]]
-  - [[JLib.Helper]]
-  - [[JLib.ValueTypes]]
+# Stable
+- [[JLib.Exceptions]]
+- [[JLib.Reflection]]
+- [[JLib.Helper]]
 - [JLib.DataGeneration](JLib.DataGeneration)
-  - DataPackages
-  - IdRegistry
-  - DataPackages
-- JLib.EfCore
-- JLib.HotChocolate
-- JLib.Testing
+
+# Unstable
+- [[JLib.DataProvider]]
+  - [Authentication](JLib.Data#authentication)
+- [[JLib.DataProvider.AutoMapper]]
+- [[JLib.DataProvider.EfCore]]
+- [[JLib.DataProvider.InMemory]]
+- [[JLib.DependencyInjection]]
+- [[JLib.ValueTypes]]
+- [JLib](JLib)
+- [[JLib.AutoMapper]]
+- [[JLib.Automapper]]
+- [[JLib.Configuration]]
+- [[JLib.Cqrs]]
+- [[JLib.EfCore]]
+- [[JLib.HotChocolate]]
+- [[JLib.Testing]]
 - [[Documentation Guidelines]]
