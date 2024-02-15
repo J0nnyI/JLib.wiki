@@ -6,7 +6,7 @@
 
 # Unstable
 - [[JLib.DataProvider]]
-  - [Authentication](JLib.Data#authentication)
+  - [Authentication](JLib.DataProvider#authentication)
 - [[JLib.DataProvider.AutoMapper]]
 - [[JLib.DataProvider.EfCore]]
 - [[JLib.DataProvider.InMemory]]
